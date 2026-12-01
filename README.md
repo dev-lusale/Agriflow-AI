@@ -4,7 +4,7 @@
 
 AgriFlow AI Zambia is an AI-powered agricultural ecosystem for Zambian farmers and agribusinesses. In one Progressive Web App it combines farm management, Grok-powered agricultural intelligence, a produce marketplace with negotiation, an input-supply marketplace, logistics, inventory, farm finances, notifications and an administrator console.
 
-Built for the Agriculture & Agribusiness hackathon challenge. Grok (xAI) is the AI engine.
+Built for the Agriculture & Agribusiness hackathon challenge.
 
 ---
 
@@ -30,7 +30,7 @@ Next.js 16 (App Router, Turbopack) · React 19 · TypeScript · Tailwind CSS v4 
 
 **Authentication.** The app uses its own server-side auth instead of Supabase Auth, so it runs on any PostgreSQL, including Supabase. Passwords are hashed with bcrypt. Sessions are stored in the database, and the cookie holds a random token (only its HMAC hash is stored), marked `httpOnly`, `SameSite=Lax` and `Secure` in production. Email verification and password reset use single-use tokens; phone verification uses OTP codes. Every page, action and route handler checks the role on the server.
 
-**Storage.** Supabase Storage is used when `NEXT_PUBLIC_SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY` are set; otherwise images are stored in PostgreSQL. Uploads are checked by magic bytes, limited to 4 MB, and served through an authorisation check.
+
 
 ---
 
@@ -49,9 +49,7 @@ npm run dev                     # http://localhost:3000
 
 To use your own PostgreSQL instead, set `DATABASE_URL` and `DIRECT_URL` and skip `db:local`.
 
-### Enable Grok
 
-Set `XAI_API_KEY` (from https://console.x.ai) and optionally `XAI_MODEL` / `XAI_VISION_MODEL` (default `grok-4.7`, which accepts image input). Without a key, every AI feature keeps working in a clearly labelled fallback mode: built-in extension guidance, backend-computed figures, and saved crop-health assessments that can be retried later.
 
 ### Demo accounts (local and controlled demos only)
 
