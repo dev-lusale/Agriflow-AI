@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button";
 import { ANDROID_APP } from "@/lib/android-app";
 
 const STEPS = [
-  ["Download the APK", "Tap the button below on your Android phone. The file is saved to Downloads."],
+  ["Download the APK", "Tap “Download APK” on your Android phone. The file is saved to Downloads."],
   ["Open the file", "Open it from your notifications or the Files app."],
   ["Allow the install", "If Android asks, allow installs from your browser or Files app for this one download."],
   ["Sign in", "Open AgriFlow AI and log in with your existing account, or create a new one."],
