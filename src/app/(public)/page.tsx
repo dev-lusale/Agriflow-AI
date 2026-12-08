@@ -24,6 +24,7 @@ import { prisma } from "@/lib/db";
 import { listingCardInclude } from "@/server/marketplace/service";
 import { FaqList, HOME_FAQ } from "./faq-data";
 import { PhoneOverview, PhoneTrio } from "@/components/marketing/phone-mockups";
+import { AndroidDownload } from "@/components/marketing/android-download";
 
 export const revalidate = 300;
 
@@ -72,6 +73,11 @@ export default async function HomePage() {
                 </Link>
               </Button>
             </div>
+            <p className="mt-4 text-sm">
+              <a href="#download" className="font-semibold text-forest-700 hover:underline">
+                Get the Android app →
+              </a>
+            </p>
             <dl className="stagger mx-auto mt-10 flex max-w-md justify-center divide-x divide-navy-200/70 rounded-full bg-white/60 px-2 py-3 shadow-sm ring-1 ring-black/[0.03] backdrop-blur">
               {[
                 [live.farmers, "farmers"],
@@ -222,6 +228,9 @@ export default async function HomePage() {
           </div>
         </div>
       </section>
+
+      {/* ───────── Android app ───────── */}
+      <AndroidDownload />
 
       {/* ───────── Benefits ───────── */}
       <section className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
